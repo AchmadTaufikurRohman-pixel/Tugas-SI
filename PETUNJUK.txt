@@ -1,0 +1,34 @@
+PETUNJUK PEMASANGAN WEB BEASISWA SAW
+
+1. Ekstrak folder beasiswa_saw_sederhana ke C:\xampp\htdocs\
+2. Buka XAMPP, lalu jalankan Apache dan MySQL.
+3. Buka http://localhost/phpmyadmin
+4. Pilih menu Import, lalu pilih file database.sql dari folder proyek.
+5. Buka http://localhost/beasiswa_saw_sederhana/
+
+Teknologi:
+- PHP Native
+- MySQL
+- HTML dan CSS sederhana
+- JavaScript sederhana untuk pencarian dan pengurutan tabel
+
+Halaman:
+- index.php: Dashboard
+- tambah.php: Tambah data
+- edit.php: Edit data
+- hapus.php: Hapus data
+- normalisasi.php: Hasil normalisasi
+- hasil.php: Nilai akhir, peringkat, ekspor CSV, cetak PDF dan grafik sederhana
+
+Catatan perhitungan:
+- Tidak ada nama siswa; setiap data ditampilkan sebagai alternatif A1, A2, dan seterusnya.
+- Bobot contoh: setiap kriteria 0,20; total 1,00.
+- Nilai raport: benefit.
+- Penghasilan orang tua: cost.
+- Jumlah tanggungan: benefit.
+- Skor rumah: Milik sendiri=1, Kontrak=3, Menumpang=4, Lainnya=2.
+- Skor listrik: 450 VA=4, 900 VA=3, 1300 VA=2, 2200 VA=1, di atas 2200 VA=1.
+- Skor status rumah dan daya listrik adalah contoh. Sesuaikan dengan aturan penilaian yang disetujui.
+- Kuota rekomendasi contoh ada 3 orang. Ubah variabel $kuota pada hasil.php sesuai kuota yang digunakan.
+- File ini belum memakai login.
+- Ekspor Excel berupa CSV yang dapat dibuka di Microsoft Excel. Untuk PDF, gunakan Cetak lalu pilih Save as PDF.
